@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-demo.webp" width="360" alt="Demo" />
+</p>
+
 <h1 align="center">
   <a href="https://github.com/antran19">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7347A&center=true&vCenter=true&width=600&lines=Hi+I+am+An+Tran;Backend+Developer;Building+Project+Nexus" alt="Typing SVG" />
@@ -5,8 +9,6 @@
 </h1>
 
 <p align="center">🇻🇳</p>
-
-https://github.com/user-attachments/assets/4297d3f0-fe33-46a9-8897-b2e472824574
 
 
 
