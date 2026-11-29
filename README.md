@@ -4,7 +4,7 @@
 
 <h1 align="center">
   <a href="https://github.com/antran19">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7347A&center=true&vCenter=true&width=600&lines=Hi+I+am+An+Tran;Backend+Developer;Building+Project+Nexus" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7347A&center=true&vCenter=true&width=600&lines=Hi+I+am+An+Tran;Backend+Developer;" alt="Typing SVG" />
   </a>
 </h1>
 
