@@ -6,6 +6,8 @@
 
 <p align="center">🇻🇳</p>
 
+https://github.com/user-attachments/assets/4297d3f0-fe33-46a9-8897-b2e472824574
+
 
 
 ## 🌐 Socials:
