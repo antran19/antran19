@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-demo.webp" width="360" alt="Demo" />
+  <img src="assets/profile-demo-wide.webp" width="100%" alt="Demo" />
 </p>
 
 <h1 align="center">
