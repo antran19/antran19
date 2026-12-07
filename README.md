@@ -25,7 +25,12 @@ code, coffee, and a lot of debugging.
 
 -- ryan tran
 
-[email](mailto:trannguyenminhan2005@gmail.com) · [facebook](https://www.facebook.com/tran.nguyen.minh.an.269407/) · [instagram](https://www.instagram.com/dwa_hau/) · [tiktok](https://www.tiktok.com/@dwa.hau5)
+## 🌐 Socials:
+
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:trannguyenminhan2005@gmail.com)
+[![Facebook](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tran.nguyen.minh.an.269407/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dwa_hau/)
+[![TikTok](https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@dwa.hau5)
 
 ## 💻 Tech Stack:
 
